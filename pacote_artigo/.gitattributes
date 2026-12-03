@@ -1,0 +1,5 @@
+# Fim de linha normalizado no git; arquivos binários de dados intocados.
+* text=auto
+*.parquet binary
+*.xlsx binary
+*.png binary

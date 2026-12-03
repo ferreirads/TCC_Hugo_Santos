@@ -1,0 +1,11 @@
+# Versões com que os resultados do artigo foram reproduzidos (Python 3.14.6, Windows 11).
+numpy==2.5.1
+pandas==3.0.5
+scipy==1.18.0
+pyarrow==25.0.1
+matplotlib==3.11.1
+# feriados nacionais para o tipo de dia da carga
+holidays==0.104
+# leitura da planilha da EPE (só para gerar a série a partir dos brutos)
+openpyxl==3.1.5
+pytest==8.3.4

@@ -1,0 +1,10 @@
+# Validação (pasta validacao/): as bibliotecas do pacote mais as de terceiros usadas para conferir.
+# Versões com que os resultados de validacao/README.md foram obtidos (Python 3.14.6, Windows 11).
+-r ../requirements.txt
+pybamm==26.6.2.0
+pvlib==0.16.1
+# o SimSES 1.3.12 em Python (v1) importa estas
+pytz==2026.6
+tqdm==4.70.1
+numpy-financial==1.1.0
+plotly==7.2.0

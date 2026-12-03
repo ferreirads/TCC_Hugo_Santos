@@ -1,0 +1,15 @@
+# Saída regenerável (cerca de 160 MB de trajetórias)
+saida/
+
+# Dados brutos: baixados de cada fonte (ver README); só a lista de sha256 entra
+dados/brutos/**
+!dados/brutos/**/
+!dados/brutos/SHA256SUMS.txt
+
+# SimSES em MATLAB, opcional, só para os testes da célula (ver README)
+dados/simses/
+
+__pycache__/
+.pytest_cache/
+.venv/
+.ruff_cache/

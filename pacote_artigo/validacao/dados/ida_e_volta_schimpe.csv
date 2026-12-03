@@ -1,0 +1,6 @@
+C_nominal,C_rms,perda_ida_e_volta_pct,fonte
+0.1,0.101,2.41,"Schimpe et al. 2018, Fig. 6, p. 8 (manuscrito OSTI 1409737)"
+0.25,0.25,3.65,"Schimpe et al. 2018, Fig. 6, p. 8 (manuscrito OSTI 1409737)"
+0.5,0.498,5.46,"Schimpe et al. 2018, Fig. 6, p. 8 (manuscrito OSTI 1409737)"
+1.0,0.986,8.85,"Schimpe et al. 2018, Fig. 6, p. 8 (manuscrito OSTI 1409737)"
+2.0,1.933,14.52,"Schimpe et al. 2018, Fig. 6, p. 8 (manuscrito OSTI 1409737)"
